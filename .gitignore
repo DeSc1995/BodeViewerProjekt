@@ -1,0 +1,16 @@
+# Build-Verzeichnisse
+build/
+*_build/
+debug/
+release/
+
+# Kompilierte Dateien
+*.o
+*.a
+*.so
+*.dll
+*.exe
+
+# Qt Creator/User-Dateien
+*.user
+*.pro.user
